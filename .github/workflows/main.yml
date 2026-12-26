@@ -1,0 +1,25 @@
+#Workflow 
+#Should have a name
+name: Hello
+
+on:
+  workflow_dispatch: 
+
+#Jobs
+#Should be inside a workflow
+#There can be one or more jobs
+jobs:
+#1st job
+  say-hello:
+    #Creates a Ephemeral container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+      #Run has the command
+      - name: say hello to everyone
+        run: echo "Hello Everyone"
+
+#Steps 
+#Should be inside the job
+
+#Actions
+#Should be inside the steps
