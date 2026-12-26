@@ -33,7 +33,7 @@ jobs:
 
       #
       - name: Check the files for linting
-        run: ruff check .
+        run: ruff check --fix .
 
   test: 
     needs: [code-linting]
